@@ -1,0 +1,20 @@
+#write a program to display
+#data type
+#size in bytes 
+
+
+import sys 
+a = input("jay ganesh...:")
+print("data type:", type(a))
+print("memory address", id(a))
+print("size in bytes", sys.getsizeof(a))
+
+
+
+
+#output
+
+##jay ganesh...:data type
+#data type:<class'str'>
+#memory address 126872481113712
+#size in bytes 50
